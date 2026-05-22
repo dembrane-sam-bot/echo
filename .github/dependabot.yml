@@ -1,0 +1,22 @@
+-e version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/echo/frontend"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "npm"
+    directory: "/echo-user-docs"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "npm"
+    directory: "/echo/cypress"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pip"
+    directory: "/echo/server"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pip"
+    directory: "/echo/agent"
+    schedule:
+      interval: "daily"
